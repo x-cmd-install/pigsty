@@ -14,15 +14,15 @@ x install pigsty
 
 ## Code insight
 
-Total: **182,400** lines of code across **574** files in the top 5 languages.
+Total: **182,468** lines of code across **573** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 112,957 | 0 | 0 | 70 |
-| Yaml | 42,480 | 12,553 | 4,860 | 374 |
-| Bash | 6,665 | 2,315 | 1,242 | 75 |
-| Jinja2 | 5,956 | 0 | 739 | 45 |
-| Sql | 3,977 | 902 | 701 | 10 |
+| Json | 112,955 | 0 | 0 | 70 |
+| Yaml | 42,379 | 12,589 | 4,818 | 373 |
+| Bash | 6,685 | 2,318 | 1,240 | 75 |
+| Jinja2 | 5,964 | 0 | 740 | 45 |
+| Sql | 3,973 | 898 | 701 | 10 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **182,400** lines of code across **574** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.6.0` (2026-11-13)
-- **Last commit**: 2026-11-12
+- **Last commit**: 2026-12-01
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 5,983 · **Forks**: 403 · **Open issues**: 624 · **Contributors**: 22
+- **Stars**: 5,987 · **Forks**: 405 · **Open issues**: 624 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 67 · **Open PRs**: 9 · **Closed issues**: 606 · **Open issues**: 18 · **Commits**: 4023
+- **Releases**: 58 · **Merged PRs**: 67 · **Open PRs**: 11 · **Closed issues**: 606 · **Open issues**: 18 · **Commits**: 4048
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 19 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for pigsty lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:46:54Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:30:18Z._
