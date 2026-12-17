@@ -14,15 +14,15 @@ x install pigsty
 
 ## Code insight
 
-Total: **177,742** lines of code across **609** files in the top 5 languages.
+Total: **177,839** lines of code across **609** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 103,516 | 0 | 0 | 70 |
-| Yaml | 44,458 | 12,115 | 4,698 | 389 |
-| Bash | 6,867 | 2,302 | 1,186 | 78 |
+| Yaml | 44,492 | 12,118 | 4,699 | 389 |
+| Bash | 6,907 | 2,301 | 1,186 | 78 |
 | Jinja2 | 6,173 | 4 | 748 | 51 |
-| Python | 4,404 | 257 | 682 | 21 |
+| Python | 4,427 | 258 | 683 | 21 |
 
 ## Source
 
@@ -32,52 +32,50 @@ Total: **177,742** lines of code across **609** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.6.0` (2026-11-13)
-- **Last commit**: 2026-12-14
-- **Assets in release**: 19
+- **Latest**: `v4.7.0` (2026-12-16)
+- **Last commit**: 2026-12-16
+- **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 6,003 · **Forks**: 405 · **Open issues**: 626 · **Contributors**: 22
+- **Stars**: 6,010 · **Forks**: 406 · **Open issues**: 628 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 81 · **Open PRs**: 10 · **Closed issues**: 611 · **Open issues**: 15 · **Commits**: 4214
+- **Releases**: 58 · **Merged PRs**: 81 · **Open PRs**: 10 · **Closed issues**: 611 · **Open issues**: 17 · **Commits**: 4222
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 19 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums](https://github.com/Vonng/pigsty/releases/download/v4.6.0/checksums) | 999 B | `other` |
-| [OFFLINE-NOTES.txt](https://github.com/Vonng/pigsty/releases/download/v4.6.0/OFFLINE-NOTES.txt) | 6.0 KiB | `other` |
-| [PACKAGE-MANIFEST.json](https://github.com/Vonng/pigsty/releases/download/v4.6.0/PACKAGE-MANIFEST.json) | 5.0 MiB | `other` |
-| [pigsty-pkg-v4.6.0.d12.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d12.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.d12.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d12.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.d13.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d13.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.d13.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d13.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.el10.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.aarch64.tgz) | 1.8 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.el10.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.x86_64.tgz) | 1.9 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.el9.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.aarch64.tgz) | 1.8 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.el9.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.x86_64.tgz) | 1.9 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.u22.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u22.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.u22.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u22.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.u24.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u24.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.u24.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u24.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.u26.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u26.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.u26.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u26.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-v4.6.0.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-v4.6.0.tgz) | 1.9 MiB | `native/unknown` |
-| [SHA256SUMS](https://github.com/Vonng/pigsty/releases/download/v4.6.0/SHA256SUMS) | 1.7 KiB | `other` |
+| [checksums](https://github.com/Vonng/pigsty/releases/download/v4.7.0/checksums) | 1.4 KiB | `other` |
+| [pigsty-pkg-v4.7.0.d12.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d12.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.d12.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d12.x86_64.tgz) | 1.6 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.d13.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d13.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.d13.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d13.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.el10.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el10.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.el10.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el10.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.el9.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el9.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.el9.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el9.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.u22.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u22.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.u22.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u22.x86_64.tgz) | 1.6 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.u24.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u24.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.u24.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u24.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.u26.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u26.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.u26.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u26.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-v4.7.0.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-v4.7.0.tgz) | 2.0 MiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/Vonng/pigsty/releases/download/v4.7.0/SHA256SUMS) | 1.4 KiB | `other` |
 
 ## Improve this data
 
@@ -88,4 +86,4 @@ Install metadata for pigsty lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:04:12Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:05:40Z._

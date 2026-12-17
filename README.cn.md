@@ -14,15 +14,15 @@ x install pigsty
 
 ## 代码洞察
 
-合计: **177,742** 行代码（覆盖前 5 种语言、共 **609** 个文件）。
+合计: **177,839** 行代码（覆盖前 5 种语言、共 **609** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 103,516 | 0 | 0 | 70 |
-| Yaml | 44,458 | 12,115 | 4,698 | 389 |
-| Bash | 6,867 | 2,302 | 1,186 | 78 |
+| Yaml | 44,492 | 12,118 | 4,699 | 389 |
+| Bash | 6,907 | 2,301 | 1,186 | 78 |
 | Jinja2 | 6,173 | 4 | 748 | 51 |
-| Python | 4,404 | 257 | 682 | 21 |
+| Python | 4,427 | 258 | 683 | 21 |
 
 ## 源代码
 
@@ -32,52 +32,50 @@ x install pigsty
 
 ## 发布
 
-- **最新版本**: `v4.6.0` (2026-11-13)
-- **最近提交**: 2026-12-14
-- **Release 含资产**: 19 个
+- **最新版本**: `v4.7.0` (2026-12-16)
+- **最近提交**: 2026-12-16
+- **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 6,003 · **Fork**: 405 · **开放 issue**: 626 · **贡献者**: 22
+- **Star**: 6,010 · **Fork**: 406 · **开放 issue**: 628 · **贡献者**: 22
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 81 · **开放 PR**: 10 · **已关闭 issue**: 611 · **开放 issue**: 15 · **提交数**: 4214
+- **发布数**: 58 · **已合并 PR**: 81 · **开放 PR**: 10 · **已关闭 issue**: 611 · **开放 issue**: 17 · **提交数**: 4222
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 19 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums](https://github.com/Vonng/pigsty/releases/download/v4.6.0/checksums) | 999 B | `other` |
-| [OFFLINE-NOTES.txt](https://github.com/Vonng/pigsty/releases/download/v4.6.0/OFFLINE-NOTES.txt) | 6.0 KiB | `other` |
-| [PACKAGE-MANIFEST.json](https://github.com/Vonng/pigsty/releases/download/v4.6.0/PACKAGE-MANIFEST.json) | 5.0 MiB | `other` |
-| [pigsty-pkg-v4.6.0.d12.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d12.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.d12.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d12.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.d13.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d13.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.d13.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.d13.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.el10.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.aarch64.tgz) | 1.8 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.el10.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el10.x86_64.tgz) | 1.9 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.el9.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.aarch64.tgz) | 1.8 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.el9.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.el9.x86_64.tgz) | 1.9 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.u22.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u22.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.u22.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u22.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.u24.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u24.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.u24.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u24.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-pkg-v4.6.0.u26.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u26.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
-| [pigsty-pkg-v4.6.0.u26.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-pkg-v4.6.0.u26.x86_64.tgz) | 1.8 GiB | `native/linux/x64` |
-| [pigsty-v4.6.0.tgz](https://github.com/Vonng/pigsty/releases/download/v4.6.0/pigsty-v4.6.0.tgz) | 1.9 MiB | `native/unknown` |
-| [SHA256SUMS](https://github.com/Vonng/pigsty/releases/download/v4.6.0/SHA256SUMS) | 1.7 KiB | `other` |
+| [checksums](https://github.com/Vonng/pigsty/releases/download/v4.7.0/checksums) | 1.4 KiB | `other` |
+| [pigsty-pkg-v4.7.0.d12.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d12.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.d12.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d12.x86_64.tgz) | 1.6 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.d13.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d13.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.d13.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d13.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.el10.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el10.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.el10.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el10.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.el9.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el9.aarch64.tgz) | 1.6 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.el9.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el9.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.u22.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u22.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.u22.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u22.x86_64.tgz) | 1.6 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.u24.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u24.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.u24.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u24.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-pkg-v4.7.0.u26.aarch64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u26.aarch64.tgz) | 1.5 GiB | `native/linux/arm64` |
+| [pigsty-pkg-v4.7.0.u26.x86_64.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.u26.x86_64.tgz) | 1.7 GiB | `native/linux/x64` |
+| [pigsty-v4.7.0.tgz](https://github.com/Vonng/pigsty/releases/download/v4.7.0/pigsty-v4.7.0.tgz) | 2.0 MiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/Vonng/pigsty/releases/download/v4.7.0/SHA256SUMS) | 1.4 KiB | `other` |
 
 ## 改进这些数据
 
@@ -88,4 +86,4 @@ pigsty 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:04:13Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T11:05:41Z._
