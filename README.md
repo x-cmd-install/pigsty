@@ -38,22 +38,22 @@ Total: **177,839** lines of code across **609** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,010 · **Forks**: 406 · **Open issues**: 628 · **Contributors**: 22
+- **Stars**: 6,011 · **Forks**: 406 · **Open issues**: 628 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 81 · **Open PRs**: 10 · **Closed issues**: 611 · **Open issues**: 17 · **Commits**: 4222
+- **Releases**: 58 · **Merged PRs**: 81 · **Open PRs**: 10 · **Closed issues**: 612 · **Open issues**: 16 · **Commits**: 4222
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 19 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for pigsty lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:27:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:08:36Z._
