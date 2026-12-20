@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1479,
       "digest": "sha256:563f41ae95f00a92761607b6b365928c44480bde97bd60ce4e431d5f23f5d30f",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-16T03:34:19Z",
       "updated_at": "2026-12-16T03:34:20Z",
       "browser_download_url": "https://github.com/pgsty/pigsty/releases/download/v4.7.0/checksums"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1798604237,
       "digest": "sha256:45b93b9c844968fdb368d4dcb0d593e14d2088da37e532bc083fa0572327797c",
-      "download_count": 13,
+      "download_count": 19,
       "created_at": "2026-12-16T03:48:55Z",
       "updated_at": "2026-12-16T03:53:00Z",
       "browser_download_url": "https://github.com/pgsty/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.d13.x86_64.tgz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1841853505,
       "digest": "sha256:bca714a8d4ae4646df0ea34e546607fd31c4279468908630079d263a2b1085d7",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-16T03:49:58Z",
       "updated_at": "2026-12-16T04:15:51Z",
       "browser_download_url": "https://github.com/pgsty/pigsty/releases/download/v4.7.0/pigsty-pkg-v4.7.0.el10.x86_64.tgz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2139894,
       "digest": "sha256:afee6726fc67b4e6bebce0af56e1f017b9868ca060468653ec1ce2b27fe00943",
-      "download_count": 19,
+      "download_count": 22,
       "created_at": "2026-12-16T03:34:19Z",
       "updated_at": "2026-12-16T03:34:21Z",
       "browser_download_url": "https://github.com/pgsty/pigsty/releases/download/v4.7.0/pigsty-v4.7.0.tgz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1479,
       "digest": "sha256:563f41ae95f00a92761607b6b365928c44480bde97bd60ce4e431d5f23f5d30f",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-16T03:34:20Z",
       "updated_at": "2026-12-16T03:34:20Z",
       "browser_download_url": "https://github.com/pgsty/pigsty/releases/download/v4.7.0/SHA256SUMS"
